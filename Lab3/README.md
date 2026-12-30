@@ -371,16 +371,3 @@ Thus, correlation and association methods can be used effectively to identify an
 - Do not infer causation only from correlation or association.
 
 ---
-
-## 12. VIVA Questions
-
-1. What is correlation?
-2. What is the difference between correlation and causation?
-3. What does a Pearson coefficient of +1 indicate?
-4. When should Spearman correlation be used?
-5. What is a contingency table?
-6. What are the null and alternative hypotheses in a chi-square test of independence?
-7. What does a p-value less than 0.05 mean?
-8. What is Cramer's V used for?
-9. What is the range of Pearson correlation?
-10. What is an observed frequency?
